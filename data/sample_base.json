@@ -1,0 +1,563 @@
+{
+  "meta": {
+    "generated_at": "2026-02-13T20:14:26.913034Z",
+    "months": [
+      "2025-12",
+      "2026-01"
+    ],
+    "granularities": [
+      "daily",
+      "hourly"
+    ]
+  },
+  "sites": [
+    {
+      "id": 1,
+      "name": "Jl. Raya Serang view Exit Tol Balaraja Timur menuju Cukupan Tangerang, Balaraja Serang",
+      "city": "Kab. Tangerang",
+      "ooh_type": "Billboard",
+      "area": "BODETABEK",
+      "lat": -6.2038949,
+      "lng": 106.4815421,
+      "base_scores": {
+        "poi_score": 85,
+        "technical_score": 70,
+        "traffic_score": 83,
+        "demographic_score": 79
+      },
+      "monthly_impression_base": 1053068,
+      "traffic_mean_daily": 45710
+    },
+    {
+      "id": 2,
+      "name": "Jl. Raya Pusdiklat View Graha Raya Menuju Alam sutra",
+      "city": "Tangerang Selatan",
+      "ooh_type": "Billboard",
+      "area": "BODETABEK",
+      "lat": -6.239849,
+      "lng": 106.663023,
+      "base_scores": {
+        "poi_score": 88,
+        "technical_score": 80,
+        "traffic_score": 75,
+        "demographic_score": 70
+      },
+      "monthly_impression_base": 1161369,
+      "traffic_mean_daily": 60960
+    },
+    {
+      "id": 3,
+      "name": "Jl. Arteri KH Noer Ali depan Shell Kalimalang",
+      "city": "Bekasi",
+      "ooh_type": "Billboard",
+      "area": "BODETABEK",
+      "lat": -6.249739,
+      "lng": 106.971361,
+      "base_scores": {
+        "poi_score": 76,
+        "technical_score": 71,
+        "traffic_score": 84,
+        "demographic_score": 86
+      },
+      "monthly_impression_base": 982227,
+      "traffic_mean_daily": 55124
+    },
+    {
+      "id": 4,
+      "name": "Lampu merah Jl.Raya Cikupa",
+      "city": "Kab. Tangerang",
+      "ooh_type": "Billboard",
+      "area": "BODETABEK",
+      "lat": -6.2066541,
+      "lng": 106.5208056,
+      "base_scores": {
+        "poi_score": 86,
+        "technical_score": 81,
+        "traffic_score": 74,
+        "demographic_score": 86
+      },
+      "monthly_impression_base": 1474872,
+      "traffic_mean_daily": 34772
+    },
+    {
+      "id": 5,
+      "name": "perempatan Jl.MT Haryono",
+      "city": "Semarang",
+      "ooh_type": "Billboard",
+      "area": "SEMARANG",
+      "lat": -7.004751,
+      "lng": 110.431952,
+      "base_scores": {
+        "poi_score": 84,
+        "technical_score": 83,
+        "traffic_score": 76,
+        "demographic_score": 72
+      },
+      "monthly_impression_base": 1322241,
+      "traffic_mean_daily": 53428
+    },
+    {
+      "id": 6,
+      "name": "Jl. Setia budi menuju Gombel Golf",
+      "city": "Semarang",
+      "ooh_type": "Billboard",
+      "area": "SEMARANG",
+      "lat": -7.0442174,
+      "lng": 110.4214601,
+      "base_scores": {
+        "poi_score": 74,
+        "technical_score": 87,
+        "traffic_score": 77,
+        "demographic_score": 85
+      },
+      "monthly_impression_base": 891620,
+      "traffic_mean_daily": 64669
+    },
+    {
+      "id": 7,
+      "name": "Jl.Sunset Ring road",
+      "city": "Bali",
+      "ooh_type": "Billboard",
+      "area": "BALI",
+      "lat": -8.7060083,
+      "lng": 115.1826613,
+      "base_scores": {
+        "poi_score": 88,
+        "technical_score": 83,
+        "traffic_score": 85,
+        "demographic_score": 68
+      },
+      "monthly_impression_base": 1027786,
+      "traffic_mean_daily": 49959
+    },
+    {
+      "id": 8,
+      "name": "Jl.Raya Canggu Kerobokan",
+      "city": "Bali",
+      "ooh_type": "Billboard",
+      "area": "BALI",
+      "lat": -8.645748,
+      "lng": 115.1620366,
+      "base_scores": {
+        "poi_score": 86,
+        "technical_score": 79,
+        "traffic_score": 75,
+        "demographic_score": 75
+      },
+      "monthly_impression_base": 1018773,
+      "traffic_mean_daily": 64877
+    },
+    {
+      "id": 9,
+      "name": "Jl. Raya Solo - Ngawi Fly Over\nPalur, Karang anyar",
+      "city": "Solo",
+      "ooh_type": "Billboard",
+      "area": "SOLO",
+      "lat": -7.5666217,
+      "lng": 110.8683444,
+      "base_scores": {
+        "poi_score": 88,
+        "technical_score": 70,
+        "traffic_score": 84,
+        "demographic_score": 70
+      },
+      "monthly_impression_base": 1615478,
+      "traffic_mean_daily": 29220
+    },
+    {
+      "id": 10,
+      "name": "Pertigaan Janti Jl. Laksda Adi Sucipto",
+      "city": "Jogjakarta",
+      "ooh_type": "Billboard",
+      "area": "YOGYAKARTA",
+      "lat": -7.783424,
+      "lng": 110.4104326,
+      "base_scores": {
+        "poi_score": 77,
+        "technical_score": 81,
+        "traffic_score": 75,
+        "demographic_score": 86
+      },
+      "monthly_impression_base": 1234892,
+      "traffic_mean_daily": 47868
+    },
+    {
+      "id": 11,
+      "name": "Jl. Kapten Sumarsono Simpang Tol Helvitia",
+      "city": "Medan",
+      "ooh_type": "Billboard",
+      "area": "MEDAN",
+      "lat": 3.6155037,
+      "lng": 98.6292185,
+      "base_scores": {
+        "poi_score": 87,
+        "technical_score": 80,
+        "traffic_score": 76,
+        "demographic_score": 74
+      },
+      "monthly_impression_base": 1193460,
+      "traffic_mean_daily": 36922
+    },
+    {
+      "id": 12,
+      "name": "Jl. Laswi",
+      "city": "Bandung",
+      "ooh_type": "Billboard",
+      "area": "BANDUNG",
+      "lat": -6.9223564,
+      "lng": 107.6301928,
+      "base_scores": {
+        "poi_score": 89,
+        "technical_score": 75,
+        "traffic_score": 75,
+        "demographic_score": 86
+      },
+      "monthly_impression_base": 1466066,
+      "traffic_mean_daily": 33244
+    },
+    {
+      "id": 13,
+      "name": "Jl. Cemara Sukajadi (Sebrang mandiri)",
+      "city": "Bandung",
+      "ooh_type": "Billboard",
+      "area": "BANDUNG",
+      "lat": -6.883972,
+      "lng": 107.596528,
+      "base_scores": {
+        "poi_score": 80,
+        "technical_score": 82,
+        "traffic_score": 74,
+        "demographic_score": 73
+      },
+      "monthly_impression_base": 1216557,
+      "traffic_mean_daily": 65483
+    },
+    {
+      "id": 14,
+      "name": "Jl.Raya Ngagel",
+      "city": "Surabaya",
+      "ooh_type": "Billboard",
+      "area": "SURABAYA",
+      "lat": -7.291205,
+      "lng": 112.743039,
+      "base_scores": {
+        "poi_score": 80,
+        "technical_score": 71,
+        "traffic_score": 80,
+        "demographic_score": 86
+      },
+      "monthly_impression_base": 1185602,
+      "traffic_mean_daily": 43902
+    },
+    {
+      "id": 15,
+      "name": "Jl. Gunung Sari",
+      "city": "Surabaya",
+      "ooh_type": "Billboard",
+      "area": "SURABAYA",
+      "lat": -7.307254,
+      "lng": 112.719597,
+      "base_scores": {
+        "poi_score": 87,
+        "technical_score": 76,
+        "traffic_score": 78,
+        "demographic_score": 72
+      },
+      "monthly_impression_base": 1564346,
+      "traffic_mean_daily": 59374
+    },
+    {
+      "id": 16,
+      "name": "Jl. Mansyur",
+      "city": "Medan",
+      "ooh_type": "Billboard",
+      "area": "MEDAN",
+      "lat": 3.5674621,
+      "lng": 98.6501977,
+      "base_scores": {
+        "poi_score": 82,
+        "technical_score": 82,
+        "traffic_score": 84,
+        "demographic_score": 85
+      },
+      "monthly_impression_base": 1221981,
+      "traffic_mean_daily": 42798
+    },
+    {
+      "id": 17,
+      "name": "Jl. Hang Tuah",
+      "city": "JAKARTA SELATAN",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.2291813,
+      "lng": 106.7978666,
+      "base_scores": {
+        "poi_score": 80,
+        "technical_score": 70,
+        "traffic_score": 80,
+        "demographic_score": 84
+      },
+      "monthly_impression_base": 1397151,
+      "traffic_mean_daily": 64492
+    },
+    {
+      "id": 18,
+      "name": "Jl. Raya Kalibata",
+      "city": "JAKARTA SELATAN",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.1914454,
+      "lng": 106.7422475,
+      "base_scores": {
+        "poi_score": 75,
+        "technical_score": 75,
+        "traffic_score": 89,
+        "demographic_score": 85
+      },
+      "monthly_impression_base": 1591587,
+      "traffic_mean_daily": 58516
+    },
+    {
+      "id": 19,
+      "name": "Jl. Sultan Iskandar Muda PIM 3",
+      "city": "JAKARTA SELATAN",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.2614041,
+      "lng": 106.7820474,
+      "base_scores": {
+        "poi_score": 79,
+        "technical_score": 76,
+        "traffic_score": 83,
+        "demographic_score": 86
+      },
+      "monthly_impression_base": 1284343,
+      "traffic_mean_daily": 56769
+    },
+    {
+      "id": 20,
+      "name": "Jl. Sisingamangaraja (Blok M)",
+      "city": "JAKARTA SELATAN",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.2426132,
+      "lng": 106.7984629,
+      "base_scores": {
+        "poi_score": 82,
+        "technical_score": 70,
+        "traffic_score": 83,
+        "demographic_score": 76
+      },
+      "monthly_impression_base": 1412993,
+      "traffic_mean_daily": 28010
+    },
+    {
+      "id": 21,
+      "name": "HR Rasuna Said (LED Granadi)",
+      "city": "JAKARTA SELATAN",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.2298857,
+      "lng": 106.8332828,
+      "base_scores": {
+        "poi_score": 77,
+        "technical_score": 80,
+        "traffic_score": 76,
+        "demographic_score": 69
+      },
+      "monthly_impression_base": 954853,
+      "traffic_mean_daily": 51522
+    },
+    {
+      "id": 22,
+      "name": "Bundaran Tugu Tani",
+      "city": "JAKARTA SELATAN",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.1833046,
+      "lng": 106.8347179,
+      "base_scores": {
+        "poi_score": 79,
+        "technical_score": 70,
+        "traffic_score": 85,
+        "demographic_score": 77
+      },
+      "monthly_impression_base": 1152115,
+      "traffic_mean_daily": 32534
+    },
+    {
+      "id": 23,
+      "name": "Metro Pondok Indah",
+      "city": "JAKARTA SELATAN",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.2800757,
+      "lng": 106.7804839,
+      "base_scores": {
+        "poi_score": 78,
+        "technical_score": 83,
+        "traffic_score": 75,
+        "demographic_score": 75
+      },
+      "monthly_impression_base": 1240713,
+      "traffic_mean_daily": 65119
+    },
+    {
+      "id": 24,
+      "name": "Wolter Monginsidi",
+      "city": "JAKARTA SELATAN",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.2389203,
+      "lng": 106.8150452,
+      "base_scores": {
+        "poi_score": 73,
+        "technical_score": 86,
+        "traffic_score": 78,
+        "demographic_score": 86
+      },
+      "monthly_impression_base": 995055,
+      "traffic_mean_daily": 29841
+    },
+    {
+      "id": 25,
+      "name": "Jl. Kyai Tapa",
+      "city": "Jakarta Barat",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.1659355,
+      "lng": 106.8005907,
+      "base_scores": {
+        "poi_score": 72,
+        "technical_score": 81,
+        "traffic_score": 75,
+        "demographic_score": 81
+      },
+      "monthly_impression_base": 1074419,
+      "traffic_mean_daily": 31236
+    },
+    {
+      "id": 26,
+      "name": "Jl. Margonda Raya depan Serabi",
+      "city": "DEPOK",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.3644643,
+      "lng": 106.8337495,
+      "base_scores": {
+        "poi_score": 87,
+        "technical_score": 72,
+        "traffic_score": 80,
+        "demographic_score": 73
+      },
+      "monthly_impression_base": 1427958,
+      "traffic_mean_daily": 62486
+    },
+    {
+      "id": 27,
+      "name": "Jl.Margonda Raya Roti Bakar Eddy",
+      "city": "DEPOK",
+      "ooh_type": "Billboard",
+      "area": "JABODETABEK",
+      "lat": -6.3709264,
+      "lng": 106.8332672,
+      "base_scores": {
+        "poi_score": 84,
+        "technical_score": 70,
+        "traffic_score": 82,
+        "demographic_score": 81
+      },
+      "monthly_impression_base": 1088844,
+      "traffic_mean_daily": 43808
+    },
+    {
+      "id": 28,
+      "name": "Sun Plaza Mall",
+      "city": "Medan",
+      "ooh_type": "Billboard",
+      "area": "Medan",
+      "lat": 3.5836675,
+      "lng": 98.6718406,
+      "base_scores": {
+        "poi_score": 76,
+        "technical_score": 88,
+        "traffic_score": 86,
+        "demographic_score": 76
+      },
+      "monthly_impression_base": 1463413,
+      "traffic_mean_daily": 63365
+    },
+    {
+      "id": 29,
+      "name": "Jl. Samratulangi (depan hotel Ibis)",
+      "city": "Makassar",
+      "ooh_type": "Billboard",
+      "area": "Makassar",
+      "lat": -5.1488874,
+      "lng": 119.4156786,
+      "base_scores": {
+        "poi_score": 82,
+        "technical_score": 73,
+        "traffic_score": 90,
+        "demographic_score": 72
+      },
+      "monthly_impression_base": 859948,
+      "traffic_mean_daily": 36600
+    },
+    {
+      "id": 30,
+      "name": "Mall JCM Entrance",
+      "city": "YOGYAKARTA",
+      "ooh_type": "Billboard",
+      "area": "YOGYAKARTA",
+      "lat": -7.753307,
+      "lng": 110.3621964,
+      "base_scores": {
+        "poi_score": 90,
+        "technical_score": 83,
+        "traffic_score": 76,
+        "demographic_score": 85
+      },
+      "monthly_impression_base": 1491618,
+      "traffic_mean_daily": 34938
+    },
+    {
+      "id": 31,
+      "name": "Jl. Padjajaran (Perempatan Anggajaya)",
+      "city": "YOGYAKARTA",
+      "ooh_type": "Billboard",
+      "area": "YOGYAKARTA",
+      "lat": -7.7582192,
+      "lng": 110.3959735,
+      "base_scores": {
+        "poi_score": 75,
+        "technical_score": 84,
+        "traffic_score": 87,
+        "demographic_score": 71
+      },
+      "monthly_impression_base": 962531,
+      "traffic_mean_daily": 65768
+    }
+  ],
+  "cities": [
+    "Bali",
+    "Bandung",
+    "Bekasi",
+    "DEPOK",
+    "JAKARTA SELATAN",
+    "Jakarta Barat",
+    "Jogjakarta",
+    "Kab. Tangerang",
+    "Makassar",
+    "Medan",
+    "Semarang",
+    "Solo",
+    "Surabaya",
+    "Tangerang Selatan",
+    "YOGYAKARTA"
+  ],
+  "ooh_types": [
+    "Billboard",
+    "Videotron"
+  ]
+}

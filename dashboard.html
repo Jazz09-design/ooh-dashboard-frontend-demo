@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Outdoor Media Analytics — Demo</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <div class="header">
+    <div style="display:flex;gap:10px;align-items:center">
+      <div class="brand">Outdoor Media Analytics</div>
+      <div class="badge">PREVIEW UI</div>
+    </div>
+    <div class="small">Mode demo: data sample (staging)</div>
+  </div>
+
+  <div class="container grid" style="gap:14px">
+    <div class="card">
+      <div class="filters">
+        <div class="field">
+          <label>Lokasi</label>
+          <select id="filterLocation"></select>
+        </div>
+        <div class="field">
+          <label>City</label>
+          <select id="filterCity"></select>
+        </div>
+        <div class="field">
+          <label>Tipe OOH</label>
+          <select id="filterOOHType"></select>
+        </div>
+        <div class="field">
+          <label>Bulan</label>
+          <select id="filterMonth"></select>
+        </div>
+        <div class="field">
+          <label>Tgl Mulai</label>
+          <input id="filterStartDate" type="date" />
+        </div>
+        <div class="field">
+          <label>Tgl Akhir</label>
+          <input id="filterEndDate" type="date" />
+        </div>
+
+        <div class="field">
+          <button id="filterApply">Terapkan</button>
+        </div>
+        <div class="field">
+          <button id="btnPdf" class="secondary">Cetak / PDF</button>
+        </div>
+      </div>
+      <div id="status" class="small" style="margin-top:10px"></div>
+    </div>
+
+    <div class="grid kpi">
+      <div class="card kpi"><div class="label">POI Score</div><div class="value" id="kpiPoi">—</div></div>
+      <div class="card kpi"><div class="label">Technical Score</div><div class="value" id="kpiTech">—</div></div>
+      <div class="card kpi"><div class="label">Traffic Score</div><div class="value" id="kpiTraffic">—</div></div>
+      <div class="card kpi"><div class="label">Demographic Score</div><div class="value" id="kpiDemo">—</div></div>
+      <div class="card kpi"><div class="label">Monthly Impression</div><div class="value" id="kpiImpr">—</div></div>
+      <div class="card kpi"><div class="label">Total Score</div><div class="value" id="kpiTotal">—</div></div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <div style="font-weight:800">Traffic Trend</div>
+          <div class="small" id="trafficSummary">—</div>
+        </div>
+        <canvas id="trafficChart"></canvas>
+      </div>
+      <div class="card">
+        <div style="font-weight:800;margin-bottom:8px">Map</div>
+        <div id="map"></div>
+        <div class="small" style="margin-top:8px">Marker menunjukkan lokasi terpilih + beberapa lokasi terdekat (demo).</div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <div style="font-weight:800;margin-bottom:8px">Demography — Audience Gender</div>
+        <canvas id="genderChart"></canvas>
+      </div>
+      <div class="card">
+        <div style="font-weight:800;margin-bottom:8px">Demography — Audience Mobile</div>
+        <canvas id="mobileChart"></canvas>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="card">
+        <div style="font-weight:800;margin-bottom:8px">Place Category</div>
+        <canvas id="placeChart"></canvas>
+      </div>
+      <div class="card">
+        <div style="font-weight:800;margin-bottom:8px">Interest Segmentation</div>
+        <canvas id="interestChart"></canvas>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    © Demo. Fokus: tampilan & alur filter. Integrasi data live bisa menyusul.
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
